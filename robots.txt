@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kimmoran.netlify.app/sitemap.xml
+Sitemap: https://fsclass-n.github.io/kimmoran/sitemap.xml
