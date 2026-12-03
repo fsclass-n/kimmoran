@@ -181,7 +181,7 @@
             </div>
 
             <ul class="stats-strip" data-aos>
-                <li><strong class="stat-num" data-count="4">4</strong><span>실배포 서비스</span></li>
+                <li><strong class="stat-num" data-count="3">3</strong><span>실배포 서비스</span></li>
                 <li><strong class="stat-num" data-count="1348" data-format="comma">1,348</strong><span>실무 교육 이수 시간</span></li>
                 <li><strong class="stat-num" data-count="25" data-suffix="+">25+</strong><span>활용 기술 스택</span></li>
                 <li><strong class="stat-num" data-count="3.92" data-decimals="2">3.92</strong><span>학점 / 4.5</span></li>
@@ -372,175 +372,132 @@
             </div>
 
             <div class="project-list">
-                <!-- Project 1: Nomadpick -->
+                <!-- Project 1: Cognipick -->
                 <article class="project-card spotlight" data-aos>
                     <div class="project-media">
-                        <img src="images/nomadpick.webp" width="1080" height="675" alt="노마드픽 여행 특가 추천 서비스 화면" loading="lazy" decoding="async">
+                        <img src="images/cognipick.webp" width="1080" height="675" alt="코그니픽 AI 학습 플랫폼 화면" loading="lazy" decoding="async">
                         <span class="project-badge">Featured</span>
                     </div>
                     <div class="project-body">
                         <header class="project-header">
-                            <p class="project-meta">Data · RPA · Recommendation <span>· 개인 프로젝트 · 기여도 100%</span></p>
-                            <h3>노마드픽 · Nomadpick</h3>
-                            <p class="project-summary">3개 여행사 특가를 자동 수집해 취향 기반으로 추천하는 여행 특가 큐레이션 서비스</p>
+                            <p class="project-meta">AI · Learning · Demand Analytics <span>· 3조 팀 프로젝트</span></p>
+                            <h3>코그니픽 · Cognipick</h3>
+                            <p class="project-summary">기업이 찾는 역량을 데이터로 읽고, 내 역량과의 갭으로 먼저 배울 강의를 골라 주는 AI 학습 플랫폼</p>
                         </header>
                         <div class="psr">
                             <div class="psr-step psr-problem">
                                 <h4><span>01</span> Problem</h4>
-                                <p>여행사마다 특가 페이지가 흩어져 있어, 조건에 맞는 상품을 비교하는 데 평균 20분 이상이 소요되었습니다.</p>
+                                <p>학습자는 기업이 실제로 요구하는 역량을 모른 채 강의를 고르고, 자신의 수준도 객관적으로 알기 어려웠습니다.</p>
                             </div>
                             <div class="psr-step psr-solution">
                                 <h4><span>02</span> Solution</h4>
                                 <ul>
-                                    <li>Playwright RPA로 3개사 특가 정기 수집, pandas로 가격·일정 정규화</li>
-                                    <li>TiDB 모델링 + 코사인 유사도 기반 맞춤 추천 Top 10</li>
-                                    <li>Plotly 가격 추이 차트, 관심 상품 알림·수집 모니터링</li>
+                                    <li>직무·산업·지역별 요구 역량 TOP과 월별 트렌드 분석</li>
+                                    <li>AI 역량 진단으로 점수·요구 수준 대비 갭·준비도 산출</li>
+                                    <li>갭을 메우는 추천 강의 6개와 근거를 보여 주는 AI 튜터</li>
                                 </ul>
                             </div>
                             <div class="psr-step psr-result">
                                 <h4><span>03</span> Result</h4>
                                 <ul class="metric-list">
-                                    <li><strong>95%↓</strong><span>비교 시간 (20분 → 1분)</span></li>
-                                    <li><strong>1,200건</strong><span>일 평균 자동 수집</span></li>
-                                    <li><strong>18%</strong><span>중복 상품 정제 제거</span></li>
+                                    <li><strong>6개</strong><span>갭을 메우는 추천 강의와 단계별 로드맵</span></li>
+                                    <li><strong>3종</strong><span>학습자·기업 담당자·관리자 역할별 화면</span></li>
+                                    <li><strong>SSE</strong><span>AI 튜터 실시간 스트리밍과 근거 강의 출처</span></li>
                                 </ul>
                             </div>
                         </div>
                         <ul class="tech-list" aria-label="사용 기술">
-                            <li>Python</li><li>FastAPI</li><li>Playwright</li><li>pandas</li><li>scikit-learn</li><li>TiDB</li><li>Plotly</li>
+                            <li>React</li><li>FastAPI</li><li>Tailwind CSS</li><li>Gemini</li><li>TiDB</li><li>Docker</li><li>Render</li>
                         </ul>
                         <div class="project-actions">
-                            <a href="https://nomadpick.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-                            <a href="https://fsclass-n.github.io/nomadpick/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github" aria-hidden="true"></i> 프로젝트 소개</a>
+                            <a href="https://cognipick.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <a href="https://fsclass-n.github.io/cognipick/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github" aria-hidden="true"></i> 프로젝트 소개</a>
                         </div>
                     </div>
                 </article>
 
-                <!-- Project 2: Picktiming -->
+                <!-- Project 2: Fashionpick -->
                 <article class="project-card spotlight" data-aos>
                     <div class="project-media">
-                        <img src="images/picktiming.webp" width="1080" height="675" alt="픽타이밍 가격 비교와 구매 타이밍 분석 화면" loading="lazy" decoding="async">
+                        <img src="images/fashionpick.webp" width="1080" height="675" alt="패션픽 패션 트렌드 쇼핑몰 화면" loading="lazy" decoding="async">
                     </div>
                     <div class="project-body">
                         <header class="project-header">
-                            <p class="project-meta">Full Stack · ML · LLM <span>· 개인 프로젝트 · 기여도 100%</span></p>
-                            <h3>픽타이밍 · Picktiming</h3>
-                            <p class="project-summary">실구매가·가격 흐름·구매 적기 점수와 AI 설명으로 구매 판단 근거를 제공하는 서비스</p>
+                            <p class="project-meta">RPA · Commerce · Automation <span>· 3조 팀 프로젝트</span></p>
+                            <h3>패션픽 · Fashionpick</h3>
+                            <p class="project-summary">트렌드 키워드를 수집해 상품을 소싱·추천하고, 주문이 들어오면 공급처별 발주서를 자동 생성하는 쇼핑몰 운영 자동화 플랫폼</p>
                         </header>
                         <div class="psr">
                             <div class="psr-step psr-problem">
                                 <h4><span>01</span> Problem</h4>
-                                <p>표시가와 배송비 포함 실구매가의 차이로 오판이 잦았고, LLM 상담 응답이 실제와 다른 가격을 말하는 환각 문제가 있었습니다.</p>
+                                <p>소규모 패션 쇼핑몰 운영자는 매일 트렌드를 확인하고, 도매 사이트의 상품을 옮겨 적고, 주문마다 발주서를 만드는 일을 사람이 반복해야 했습니다.</p>
                             </div>
                             <div class="psr-step psr-solution">
                                 <h4><span>02</span> Solution</h4>
                                 <ul>
-                                    <li>배송비를 포함한 판매처별 실구매가 비교 로직</li>
-                                    <li>7·30·90일 가격 이력 기반 scikit-learn 구매 적기 점수</li>
-                                    <li>Gemini 응답의 숫자를 DB 값과 대조하는 검증·대체 설명 로직</li>
+                                    <li>트렌드 키워드 수집, 순위 변동·급상승 탐지와 도매 상품 소싱·마진 계산</li>
+                                    <li>주문 즉시 공급처별 발주서 병합과 Excel/PDF 생성</li>
+                                    <li>WebSocket 실시간 신규 주문 팝업과 RPA 결과 알림</li>
                                 </ul>
                             </div>
                             <div class="psr-step psr-result">
                                 <h4><span>03</span> Result</h4>
                                 <ul class="metric-list">
-                                    <li><strong>0건</strong><span>AI 가격 오류 노출</span></li>
-                                    <li><strong>0건</strong><span>가격 이력 중복 저장</span></li>
-                                    <li><strong>3단계</strong><span>사용자 역할 권한 분리</span></li>
+                                    <li><strong>1건→자동</strong><span>주문 1건마다 공급처별 발주서 자동 생성</span></li>
+                                    <li><strong>3업무</strong><span>트렌드·소싱·발주를 RPA로 자동화</span></li>
+                                    <li><strong>실시간</strong><span>새로고침 없이 뜨는 주문·급상승 알림</span></li>
                                 </ul>
                             </div>
                         </div>
                         <ul class="tech-list" aria-label="사용 기술">
-                            <li>React</li><li>FastAPI</li><li>TiDB</li><li>scikit-learn</li><li>Gemini</li><li>Docker</li>
+                            <li>React</li><li>FastAPI</li><li>Playwright</li><li>WebSocket</li><li>pandas</li><li>TiDB</li><li>Docker</li><li>Render</li>
                         </ul>
                         <div class="project-actions">
-                            <a href="https://picktiming.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-                            <a href="https://fsclass-n.github.io/picktiming/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github" aria-hidden="true"></i> 프로젝트 소개</a>
+                            <a href="https://fashionpick.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <a href="https://fsclass-n.github.io/fashionpick/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github" aria-hidden="true"></i> 프로젝트 소개</a>
                         </div>
                     </div>
                 </article>
 
-                <!-- Project 3: Homepick -->
+                <!-- Project 3: Jobpick -->
                 <article class="project-card spotlight" data-aos>
                     <div class="project-media">
-                        <img src="images/homepick.webp" width="1080" height="675" alt="홈픽 부동산 플랫폼 화면" loading="lazy" decoding="async">
+                        <img src="images/jobpick.webp" width="1080" height="675" alt="잡픽 채용 공고 커리어 컨설팅 화면" loading="lazy" decoding="async">
                     </div>
                     <div class="project-body">
                         <header class="project-header">
-                            <p class="project-meta">Backend · Security · CI/CD <span>· 개인 프로젝트 · 기여도 100%</span></p>
-                            <h3>홈픽 · Homepick</h3>
-                            <p class="project-summary">조건 기반 부동산 추천을 목표로 회원·인증·Q&amp;A 등 서비스 기반을 구축한 Spring Boot 플랫폼</p>
+                            <p class="project-meta">Data · Career · Analytics <span>· 3조 팀 프로젝트</span></p>
+                            <h3>잡픽 · Jobpick</h3>
+                            <p class="project-summary">채용 공고를 공식 오픈 API로 수집하고, 역량 갭 분석과 합격선까지의 거리를 계산하는 커리어 컨설팅 플랫폼</p>
                         </header>
                         <div class="psr">
                             <div class="psr-step psr-problem">
                                 <h4><span>01</span> Problem</h4>
-                                <p>추천 기능 확장에 앞서 안전한 회원 체계와 배포 파이프라인이 없었고, 수동 빌드·배포로 매번 15분 이상이 걸렸습니다.</p>
+                                <p>공고가 포털·공공기관에 흩어져 형식이 제각각이고, "내가 이 공고에 맞는가"를 직관으로 판단해야 했습니다.</p>
                             </div>
                             <div class="psr-step psr-solution">
                                 <h4><span>02</span> Solution</h4>
                                 <ul>
-                                    <li>Controller·Service·Repository 계층 분리 설계</li>
-                                    <li>BCrypt 해시 저장, 입력 검증·중복 ID 방지, 세션 로그인</li>
-                                    <li>Docker 이미지화 + GitHub Actions CI 빌드 자동 검증</li>
+                                    <li>공식 오픈 API 6종 수집 어댑터, 소스별 오류 격리와 external_id 중복 제거</li>
+                                    <li>적합도·합격선까지의 거리 계산과 부족 역량 우선순위</li>
+                                    <li>Pick Score로 보는 준비 진행도와 서버가 검증하는 3단계 권한</li>
                                 </ul>
                             </div>
                             <div class="psr-step psr-result">
                                 <h4><span>03</span> Result</h4>
                                 <ul class="metric-list">
-                                    <li><strong>73%↓</strong><span>배포 시간 (15분 → 4분)</span></li>
-                                    <li><strong>0건</strong><span>평문 비밀번호 저장</span></li>
-                                    <li><strong>100%</strong><span>PR 단위 빌드 자동 검증</span></li>
+                                    <li><strong>6종</strong><span>공식 오픈 API를 공통 스키마로 정규화</span></li>
+                                    <li><strong>80점</strong><span>합격선까지의 거리를 공고별로 계산</span></li>
+                                    <li><strong>3단계</strong><span>서버에서 검증하는 권한 모델</span></li>
                                 </ul>
                             </div>
                         </div>
                         <ul class="tech-list" aria-label="사용 기술">
-                            <li>Java</li><li>Spring Boot</li><li>Thymeleaf</li><li>TiDB/MySQL</li><li>Docker</li><li>GitHub Actions</li>
+                            <li>React</li><li>FastAPI</li><li>SQLAlchemy</li><li>MySQL/TiDB</li><li>JWT</li><li>Docker</li><li>Render</li>
                         </ul>
                         <div class="project-actions">
-                            <a href="https://homepick.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-                            <a href="https://fsclass-n.github.io/homepick/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github" aria-hidden="true"></i> 프로젝트 소개</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Project 4: Personal Portfolio -->
-                <article class="project-card spotlight" data-aos>
-                    <div class="project-media">
-                        <img src="images/portfolio.png" width="1280" height="800" alt="김모란 개인 포트폴리오 다크 테마 화면" loading="lazy" decoding="async">
-                    </div>
-                    <div class="project-body">
-                        <header class="project-header">
-                            <p class="project-meta">Frontend · UX · SEO <span>· 개인 프로젝트 · 기여도 100%</span></p>
-                            <h3>Personal Portfolio</h3>
-                            <p class="project-summary">채용 담당자가 30초 안에 역량과 연락처를 파악하도록 설계한 다크 테마 포트폴리오</p>
-                        </header>
-                        <div class="psr">
-                            <div class="psr-step psr-problem">
-                                <h4><span>01</span> Problem</h4>
-                                <p>기존 이력서는 핵심 역량과 연락처를 찾기까지 여러 번의 스크롤이 필요했고, 프로젝트 성과가 수치로 드러나지 않았습니다.</p>
-                            </div>
-                            <div class="psr-step psr-solution">
-                                <h4><span>02</span> Solution</h4>
-                                <ul>
-                                    <li>Hero에 핵심 역량 3가지·지표 배치, 상시 노출 퀵 독(전화·메일·복사)</li>
-                                    <li>Vanilla JS 경량 인터랙션, 이미지 lazy-loading, 시맨틱 HTML·ARIA</li>
-                                    <li>Web3Forms 비동기 문의 폼과 전송 상태·실패 대체 경로</li>
-                                </ul>
-                            </div>
-                            <div class="psr-step psr-result">
-                                <h4><span>03</span> Result</h4>
-                                <ul class="metric-list">
-                                    <li><strong>1클릭</strong><span>어느 위치에서든 연락 가능</span></li>
-                                    <li><strong>0개</strong><span>프레임워크 의존성</span></li>
-                                    <li><strong>3단계</strong><span>반응형 브레이크포인트</span></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <ul class="tech-list" aria-label="사용 기술">
-                            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Web3Forms</li><li>Netlify</li>
-                        </ul>
-                        <div class="project-actions">
-                            <a href="https://fsclass-n.github.io/kimmoran/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-                            <a href="https://github.com/fsclass-n/kimmoran" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github" aria-hidden="true"></i> 소스 코드</a>
+                            <a href="https://jobpick.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Live Demo <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                            <a href="https://fsclass-n.github.io/jobpick/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline"><i class="fab fa-github" aria-hidden="true"></i> 프로젝트 소개</a>
                         </div>
                     </div>
                 </article>
